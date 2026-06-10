@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de participantes del club de lectura</title>
+</head>
+<body>
+  <header>
+    <h1>Club de Lectura Escolar</h1>
+    <p>Completa el formulario para inscribirte en las actividades del club de lectura.</p>
+  </header>
+
+  <main>
+    <section id="registro">
+      <h2>Formulario de registro</h2>
+
+      <form action="#" method="post">
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" required>
+
+        <label for="area">Área de interés</label>
+        <select id="area" name="area" required>
+          <option value="">Selecciona una opción</option>
+          <option value="Cuentos">Lectura de cuentos</option>
+          <option value="Novelas">Lectura de novelas</option>
+        </select>
+
+        <button type="submit">Registrar participantes</button>
+      </form>
+    </section>
+
+    <section id="datos">
+      <h2>Datos del proyecto</h2>
+
+      <table border="1">
+        <caption>Registro de participantes del club de lectura</caption>
+        <tr>
+          <th>Nombre</th>
+          <th>Actividad</th>
+        </tr>
+        <tr>
+          <td>Estefany Falconi</td>
+          <td>Lectura de cuentos</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Club de lectura 2026</p>
+  </footer>
+</body>
+</html>
